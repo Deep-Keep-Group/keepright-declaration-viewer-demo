@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KEEPRIGHT ▸ DECLARATION VIEWER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="memphis-bg" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main class="page">
+    <header class="poster poster--compact">
+      <span class="regmark regmark--tl" aria-hidden="true"></span>
+      <span class="regmark regmark--tr" aria-hidden="true"></span>
+      <div class="halftone halftone--cyan" aria-hidden="true"></div>
+      <span class="tape tape--a" aria-hidden="true"></span>
+      <span class="shape shape--triangle" aria-hidden="true"></span>
+      <span class="shape shape--circle" aria-hidden="true"></span>
+      <span class="shape shape--squiggle" aria-hidden="true"></span>
+      <span class="shape shape--bars" aria-hidden="true"></span>
+
+      <p class="poster__kicker">KEEPRIGHT // NO·SERVER // DEMO VERSION 0x01</p>
+      <h1 class="poster__title">
+        <span class="word word--solid">KEEP</span>
+        <span class="word word--ghost">RIGHT</span>
+        <span class="word word--accent">VIEWER</span>
+      </h1>
+      <p class="poster__sub">
+        Drop a <code>declaration.json</code> anywhere · we render it fancy · nothing leaves your machine
+      </p>
+    </header>
+
+    <button type="button" id="loadAnother" class="btn btn--ghost" hidden>↺ LOAD ANOTHER FILE</button>
+    <p id="status" class="status" role="status" hidden></p>
+
+    <section id="dropzone" class="dropzone panel">
+      <div class="dropzone__inner">
+        <p class="dropzone__eyebrow">// INPUT CHANNEL OPEN //</p>
+        <h2 class="dropzone__title">Drop your declaration here</h2>
+        <p class="dropzone__sub">or choose a file from disk</p>
+        <label class="btn btn--primary">
+          <input id="fileInput" type="file" accept=".json,application/json" hidden>
+          <span class="btn__label">CHOOSE&nbsp;JSON</span>
+          <span class="btn__arrow">▸</span>
+        </label>
+        <p class="dropzone__fine">Self-describing KeepRight declarations only · validated against the schema when online</p>
+      </div>
+    </section>
+
+    <div id="viewer" class="viewer" hidden></div>
+
+    <p class="poster__fine">
+      standalone&nbsp;demo · make one with the <a href="https://github.com/Deep-Keep-Group/keepright-declaration-maker-demo">declaration maker demo</a> · <a href="https://keepright.info/building">build your own</a>
+    </p>
+  </main>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
